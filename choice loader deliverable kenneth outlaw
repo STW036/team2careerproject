@@ -1,0 +1,16 @@
+with open(r"choices.txt", 'r') as cfile:
+    choices = cfile.readlines()
+    for line_number, line in enumerate(choices):
+            ok_line = line.strip()
+
+            if ok_line == "":
+                continue
+
+            if "|" in ok_line:
+                split_part = ok_line.split(" | ")
+            
+            else:
+                print(f"Badly Formatted: Line {line_number} for |")
+                continue
+
+            print(split_part)
