@@ -1,0 +1,25 @@
+Computer Programmer | Computer programmers write, modify, and test code and scripts that allow computer software and applications to function properly.
+Graphic Designer | Graphic designers create visual concepts, using computer software or by hand, to communicate ideas that inspire, inform, and captivate consumers.
+Accountant | Accountants and auditors prepare and examine financial records.
+Psychologist / Therapist | Psychologists study cognitive, emotional, and social processes and behavior by observing, interpreting, and recording how people relate to one another and to their environments.
+Mathematician | study numbers, structures, space, and change to discover new principles, recognize patterns, and solve complex problems
+Lawyer | Lawyers advise and represent clients on legal proceedings or transactions.
+Cook | Cooks season and prepare foods, including soups, salads, entrees, and desserts.
+Actor | Actors express ideas and portray characters in theater, film, television, and other performing arts media.
+Firefighter | Firefighters control and put out fires and respond to emergencies involving life, property, or the environment.
+Mechanic | repairs, maintains, and services machinery, vehicles, and equipment by diagnosing issues, replacing broken parts, and performing routine upkeep
+Architect | Architects plan and design houses, factories, office buildings, and other structures.
+Teacher / Education | educates, guides, and supports students by delivering academic instruction, fostering social and emotional skills, and managing the classroom
+Writer / Author / Novelist | Writers use written words to communicate ideas, share information, tell stories, or express emotions
+Video Editor | takes raw video and audio footage and assembles it into a cohesive, engaging, and polished final story
+Dentist | Medical professional who treats injuries relating to the teeth, gums and oral cavity.
+Physician |  Physicians and surgeons diagnose and treat injuries or illnesses and address health maintenance.
+Psychiatrist | specializes in the diagnosis, treatment through medicine, and prevention of mental, emotional, and behavioral disorders
+Fashion Designer | Fashion designers create clothing, accessories, and footwear.
+Construction Worker | builds, repairs, and maintains structures like buildings, roads, and bridges
+Personal Trainer | Fitness trainers and instructors lead, instruct, and motivate individuals or groups in exercise activities.
+Gardener | grows, maintains, and cares for plants, lawns, flowers, trees, and outdoor or indoor green spaces
+Athlete | Athletes and sports competitors participate in organized, officiated sporting events to entertain spectators.
+Veterinarian | Veterinarians care for the health of animals and work to protect public health
+Cyber Security Analyst | protects an organization's computer systems, networks, and digital data from cyber threats, hacks, and security breaches
+Public Relations Manager  Public relations managers direct the creation of materials that will enhance the public image of their employer or client. Fundraising managers coordinate campaigns that bring in donations for their organization.
