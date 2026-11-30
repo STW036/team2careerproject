@@ -1,0 +1,34 @@
+test_questions = ["how satisfied are you with our service",
+                     "how likely are you to recommend our product to others",
+                     "how would you rate the quality of our customer support"]
+user_response = []
+
+question_chosen = 0
+question_count = 1
+asking = True
+
+
+while asking == True:
+    print("Question " + str(question_count) + ":")
+    userresponse = input("On a scale of 1-5, " + test_questions[question_chosen] + "?: ")
+
+    if userresponse.isdigit() and userresponse in ["1", "2", "3", "4", "5"] or (" " in userresponse) and userresponse != " ":
+        user_response.append(int(userresponse.strip(" ")))
+        question_chosen += 1
+        question_count += 1
+        print("accepted answer")
+    else:
+        if isinstance(userresponse, str):
+            print("Please enter a number.") 
+        elif isinstance(userresponse, float):
+            print("Please enter a whole number.")
+        elif int(userresponse) < 1 or int(userresponse) > 5 and not isinstance(userresponse, float):
+                    print("Please enter a number between 1-5")
+        elif userresponse == "" or userresponse == " ":
+            print("Please enter a number.")
+
+    if question_chosen >= len(test_questions):
+        print("Thank you for completing the survey!")
+        asking = False   
+
+print(user_response)
