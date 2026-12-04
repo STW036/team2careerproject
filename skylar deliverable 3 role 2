@@ -1,0 +1,84 @@
+import tkinter as tk
+from tkinter import messagebox
+from unicodedata import name
+
+# goal: build a quiz that asks one question at a time
+
+root = tk.Tk()
+root.title("Quiz")
+
+test_questions = ["I would rather work outdoors than work in an office.",
+                     "I need an active lifestyle and would like to move a lot.",
+                     "I prefer working with computers.",
+                     "I would like to work with and talk to other people, including working with others in teams.",
+                     "I want a high salary.",
+                     "I would like to use direct, hands-on methods.",
+                     "I would like to protect others.",
+                     "I consider myself a creative person.",
+                     "I would like to be in charge of my own independent projects.",
+                     "I enjoy being in the spotlight.",
+                     "I enjoy working with numbers.",
+                     "I enjoy assembling things together.",
+                     "I would like to direct and be in charge of others.",
+                     "I enjoy a friendly rivalry.",
+                     "I work better when I am directed by someone else.",
+                     "It is important for me to help others, and doing so makes my day.",
+                     "I prefer careers with lower barriers to entry.",
+                     "I would prefer a college degree over trade school.",
+                     "I prefer working in an office with open spaces.",
+                     "I can keep secrets.",
+                     "I enjoy talking to strangers.",
+                     "I want a scholarly career.",
+                     "I like working with food.",
+                     "I like to solve puzzles.",
+                     "I tend to focus on the beauty of things.",]
+
+user_response = []
+
+question_chosen = 0
+question_count = 1
+asking = True
+
+
+name_label = tk.Label(root, text=f"Question {question_count}: {test_questions[question_chosen]}")
+name_label.grid(row=0, column=0, padx=10, pady=10)
+
+answer = tk.StringVar(root, value="")  # Variable to hold the user's answer
+
+SA_radio = tk.Radiobutton(root, text="5 = Strongly Agree", variable=answer, value=5)
+SA_radio.grid(row=1, column=1, sticky="w")
+A_radio = tk.Radiobutton(root, text="4 = Agree", variable=answer, value=4)
+A_radio.grid(row=2, column=1, sticky="w")
+N_radio = tk.Radiobutton(root, text="3 = Neutral", variable=answer, value=3)
+N_radio.grid(row=3, column=1, sticky="w")
+D_radio = tk.Radiobutton(root, text="2 = Disagree", variable=answer, value=2)
+D_radio.grid(row=4, column=1, sticky="w")
+SD_radio = tk.Radiobutton(root, text="1 = Strongly Disagree", variable=answer, value=1)
+SD_radio.grid(row=5, column=1, sticky="w")
+
+
+while asking == True:
+    def submit():
+        global question_count, question_chosen, asking
+        question = answer.get()
+        if question:
+            user_response.append(question)
+            print(answer.get())
+            question_chosen += 1
+            question_count += 1
+            if question_chosen < len(test_questions):
+                name_label.config(text=f"Question {question_count}: {test_questions[question_chosen]}")
+                answer.set("")  # Clear the previous answer
+            else:
+                messagebox.showinfo("Quiz Complete", "Thank you for completing the quiz!")
+                asking = False
+                root.destroy()
+        else:
+            messagebox.showwarning("Input Error", "Please select an answer before submitting.")
+
+    submit_button = tk.Button(root, text="Submit", command=submit)
+    submit_button.grid(row=6, column=0, columnspan=2, pady=10, sticky="w")
+
+    root.mainloop()
+
+root.mainloop()
